@@ -1,0 +1,5 @@
+/output/
+/Manifest.toml
+*.f32
+.DS_Store
+Thumbs.db
