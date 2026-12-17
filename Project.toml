@@ -1,0 +1,13 @@
+name = "CylinderWakeLBM"
+uuid = "53a7eac4-50b9-496a-b200-000cf6b27b4b"
+authors = ["Meysam Rajabi"]
+version = "0.1.0"
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
